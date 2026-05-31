@@ -78,6 +78,7 @@
 
 | 工具 | 版本 | 用途 |
 |------|------|------|
+| opencli | 1.8.1 | AI 驱动的网站 CLI 化工具 |
 | ollama | 0.24.0 | 本地 LLM 运行 |
 | Claude Code | 2.1.158 | AI 编程助手 |
 | VS Code | 1.122.1 | 代码编辑器 |
@@ -99,7 +100,7 @@ winget install jqlang.jq --source winget
 winget install Microsoft.WindowsTerminal --source winget
 
 # Node.js 工具
-npm install -g tldr
+npm install -g tldr opencli
 
 # Python 工具
 pip install httpie yt-dlp
@@ -139,11 +140,12 @@ eval "$(starship init bash)"
 
 ## 📊 统计
 
-- **总数**：20+ CLI 工具
+- **总数**：21 CLI 工具
 - **包管理器**：3 个
 - **开发工具**：8 个
 - **终端增强**：3 个
 - **网络工具**：3 个
+- **AI 相关**：4 个
 
 ---
 
